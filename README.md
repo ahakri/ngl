@@ -57,7 +57,7 @@ server/
   auth.js billing.js app.js index.js
 web/                      React + Vite front end
 test/                     node:test suites (classifier cases are real agenda items)
-reports/, research_notes/ the research behind the choice
+reports/                  the research behind the choice
 ```
 
 The API is documented in the app at `/docs`.
